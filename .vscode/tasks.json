@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "mingw32-make",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "run",
+            "type": "shell",
+            "command": "mingw32-make run",
+            "group": "test"
+        },
+        {
+            "label": "clean",
+            "type": "shell",
+            "command": "mingw32-make clean"
+        }
+    ]
+}
